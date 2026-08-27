@@ -1,0 +1,67 @@
+# FB-VNC-SRV-LIB
+# ----------------
+#
+# File: .gitignore
+#
+# Purpose:
+#     Keep compiler output and locally generated executables out of the
+#     source repository.
+#
+# Responsibilities:
+#     - ignore the artifacts produced by the Makefile
+#     - ignore common FreeBASIC compiler and linker intermediates
+#
+# This file intentionally does not ignore source, documentation, or editor
+# configuration that may be useful to other contributors.
+
+# -----------------------------------------------------------------------------
+# Libraries and compiler intermediates
+# -----------------------------------------------------------------------------
+
+*.a
+*.o
+*.obj
+*.lib
+
+# -----------------------------------------------------------------------------
+# Shared libraries and platform debugging output
+# -----------------------------------------------------------------------------
+
+*.dll
+*.dylib
+*.pdb
+*.so
+*.so.*
+*.dSYM/
+
+# -----------------------------------------------------------------------------
+# Demonstration programs
+# -----------------------------------------------------------------------------
+
+/fbvnc-server-demo
+/fbvnc-server-demo-gfx3
+/fbvnc-server-demo.exe
+/fbvnc-server-demo-gfx3.exe
+
+# -----------------------------------------------------------------------------
+# Test and performance executables
+# -----------------------------------------------------------------------------
+
+/tests/test_pixel_format
+/tests/test_capture
+/tests/test_server_integration
+/tests/test_authentication
+/tests/perf_capture
+/tests/perf_server
+/tests/perf_capture-gfx3
+/tests/perf_server-gfx3
+/tests/*.exe
+
+# -----------------------------------------------------------------------------
+# Crash output
+# -----------------------------------------------------------------------------
+
+core
+core.*
+
+# end of .gitignore
